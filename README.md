@@ -6,7 +6,7 @@ const N4N1T0 = {
 
   about: {
     name: "Adrián Álvarez (Nano)",
-    role: "Front-End Developer / Marketing Strategist",
+    role: "Full-Stack Developer",
     origin: "Cuba 🇨🇺",
     location: "Asturias, Spain 🇪🇸",
     focus: [
@@ -32,6 +32,9 @@ const N4N1T0 = {
     "Appwrite ✍️",
     "Node.js 🌐",
     "Express ⚙️",
+    "Hono.js 🔰",
+    "Nest.js 🧺",
+    "Turbo (monorepo) 🏎",
     "Docker 🐳",
     "AWS ☁️",
   ],
