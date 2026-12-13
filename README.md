@@ -6,7 +6,8 @@ const N4N1T0 = {
 
   about: {
     name: "Adrián Álvarez (Nano)",
-    role: "Full-Stack Developer",
+    role: "Senior Full-Stack & Frontend Engineer",
+    current: "Frontend Engineer @ Kreitech",
     origin: "Cuba 🇨🇺",
     location: "Asturias, Spain 🇪🇸",
     focus: [
@@ -17,72 +18,79 @@ const N4N1T0 = {
     ],
   },
 
-  stack: [
-    "React ⚛️",
-    "Next.js ▲",
-    "Astro 🚀",
-    "TailwindCSS 💨",
-    "Sanity 🛠️",
-    "Hydrogen 🧬",
-    "GraphQL 🔮",
-    "GROQ 📊",
-    "SQL 🗄️",
-    "MongoDB 🍃",
-    "Supabase 🐉",
-    "Appwrite ✍️",
-    "Node.js 🌐",
-    "Express ⚙️",
-    "Hono.js 🔰",
-    "Nest.js 🧺",
-    "Turbo (monorepo) 🏎",
-    "Docker 🐳",
-    "AWS ☁️",
-  ],
-
-  blog: [
-    {
-      title: "Astro Actions and Vanilla JavaScript for Forms",
-      link: "https://dev.to/n4n1t0/astro-actions-and-vanilla-javascript-for-forms-4lfl",
-    },
-    {
-      title:
-        "Automate Your Product Feed in Google Merchant Center with Node.js",
-      link: "https://dev.to/n4n1t0/automate-your-product-feed-in-google-merchant-center-with-nodejs-4jk3",
-    },
-    {
-      title: "Search and AI: The Dream Team for an eCommerce Revenue Boost",
-      link: "https://dev.to/n4n1t0/search-and-ai-the-dream-team-for-an-ecommerce-revenue-boost-11el",
-    },
-  ],
+  stack: {
+    frontend: ["TypeScript 🔷", "React ⚛️", "Next.js ▲", "Astro 🚀", "Vite ⚡", "TailwindCSS 💨"],
+    mobile: ["React Native 📱", "Expo 🧭"],
+    ecommerce: ["Shopify (Liquid) 🛍️", "Hydrogen 🧬", "Sanity 🛠️", "GROQ 📊"],
+    backend: ["Node.js 🌐", "Hono.js 🔰", "Nest.js 🧺", "Express ⚙️", "tRPC 🔗", "GraphQL 🔮"],
+    data: ["PostgreSQL 🐘", "Supabase 🐉", "Appwrite ✍️", "MongoDB 🍃", "Drizzle 💧", "Prisma 🔺"],
+    devops: ["AWS ☁️", "Cloudflare 🌩️", "Vercel ▲", "Docker 🐳", "GitHub Actions 🤖", "Turbo (monorepo) 🏎"],
+    ai: ["Claude API 🧠", "Vercel AI SDK ✨", "MCP 🔌", "AI agent workflows 🕹️"],
+  },
 
   featuredRepos: [
     {
-      name: "Forge",
+      name: "nano-factory",
       description:
-        "Modern AI-powered workplace management app (PMS). Built with Next.js, TypeScript, Appwrite, and React Query.",
-      link: "https://github.com/N4N1T0/forge",
+        "CLI daemon that turns GitHub issues into pull requests through a pipeline of AI agents.",
+      link: "https://github.com/N4N1T0/nano-factory",
     },
     {
       name: "Comercify",
       description:
-        "E-commerce utility functions by the community, for the community.",
+        "Typed, dependency-free e-commerce utilities: import from npm or copy the source with the CLI.",
       link: "https://github.com/N4N1T0/comercify",
     },
     {
-      name: "portfolio_2.0",
+      name: "Forge",
       description:
-        "A modern, performant and multilingual portfolio website built with Astro, Preact, and Tailwind CSS.",
-      link: "https://github.com/N4N1T0/portfolio_2.0",
+        "Workspace management boilerplate with roles, projects and tasks. Next.js, Appwrite and Hono.",
+      link: "https://github.com/N4N1T0/forge",
+    },
+  ],
+
+  sideProject: {
+    name: "Pomodoro Warrior 🍅⚔️",
+    description: "A focus timer turned into a game.",
+    link: "https://www.pomodorowarrior.com",
+  },
+
+  openSource: [
+    {
+      project: "Starwind UI",
+      contribution: "Added the Kbd component",
+      link: "https://github.com/starwind-ui/starwind-ui/pull/66",
+    },
+    {
+      project: "tiptap-shadcn",
+      contribution: "Fixed toolbar buttons submitting the parent form",
+      link: "https://github.com/ehtisham-afzal/tiptap-shadcn/pull/3",
+    },
+  ],
+
+  blog: [
+    {
+      title: "Building a paid Pomodoro game with Expo, Appwrite and RevenueCat",
+      link: "https://dev.to/n4n1t0/building-a-paid-pomodoro-game-with-expo-appwrite-and-revenuecat-4ho5",
+    },
+    {
+      title: "From three apps to one monorepo",
+      link: "https://dev.to/n4n1t0/from-three-apps-to-one-monorepo-3klj",
+    },
+    {
+      title: "The Rate Limiter Was the Outage",
+      link: "https://dev.to/n4n1t0/the-rate-limiter-was-the-outage-388i",
     },
   ],
 
   links: {
-    portfolio: "https://www.adrian-alvarez.dev/en",
+    portfolio: "https://www.adrian-alvarez.com/en",
     linkedin: "https://www.linkedin.com/in/adrian-nano-alvarez/",
+    devto: "https://dev.to/n4n1t0",
   },
 
   funFact: {
-    title: "Im a boxing coach too! 🥊😜",
+    title: "I'm a boxing coach too! 🥊😜",
     link: "https://www.instagram.com/p/C211ZiroeqL/?next=%2F",
   },
 };
